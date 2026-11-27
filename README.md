@@ -1,6 +1,9 @@
 <h1 align="center">Hi, I'm Adarsh 👋</h1>
 <p align="center">
-  MSc Data Science & AI student at Saarland University · Generative AI/Data Engineer · Building data pipelines, LLM agents, and RAG systems
+  MSc Data Science & AI student at Saarland University · Generative AI/Data Engineer
+</p>
+<p align="center">
+  Building data pipelines, LLM agents, and RAG systems
 </p>
 <div align="center">
   <a href="https://www.linkedin.com/in/anandina"><img src="https://img.shields.io/badge/LinkedIn-d5d5d5?style=for-the-badge&logo=linkedin&logoColor=0A0209"/></a>
