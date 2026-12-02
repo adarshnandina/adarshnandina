@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Adarsh 👋</h1>
 <p align="center">
-  MSc Data Science & AI student at Saarland University · Generative AI/Data Engineer
+  MSc Data Science & AI student at Saarland University · AI/Data Engineer
 </p>
 <p align="center">
   Building data pipelines, LLM agents, and RAG systems
